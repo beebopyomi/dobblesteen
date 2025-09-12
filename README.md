@@ -1,7 +1,4 @@
-
-> Open this page at [https://beebopyomi.github.io/dobblesteen/](https://beebopyomi.github.io/dobblesteen/)
-
-## Use as Extension
+## school project
 
 This repository can be added as an **extension** in MakeCode.
 
